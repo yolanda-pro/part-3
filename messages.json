@@ -1,0 +1,18 @@
+{
+"Sender":"mabena",
+"Recipient":"shaun",
+"MessageID":"6866266909",
+"Message":"hello how are you",
+"Hash":"68:0:HELLOYOU"
+{
+"Sender":"Developer",
+"Recipient":"+27838884567",
+"MessageID":"4624008172",
+"Message":"Where are you? You are late! I have asked you to be on time.",
+"Hash":"46:2:WHERETIME."
+{
+"Sender":"Developer",
+"Recipient":"+27838884567",
+"MessageID":"1176512436",
+"Message":"Ok, I am leaving without you.",
+"Hash":"11:5:OK,YOU."
